@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ganga & Devendra Vivah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-photo-wrap">
+      <img src="couple.jpg" alt="Ganga & Devendra" class="hero-photo" id="heroPhoto" onerror="this.style.display='none'; document.querySelector('.hero-photo-placeholder').style.display='flex'" />
+      <div class="hero-photo-placeholder" style="display:none">
+        <span class="placeholder-emoji">💑</span>
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <p class="shubh-label">✦ पवित्र विवाह ✦</p>
+      <div class="names-row">
+        <div class="name-block">
+          <h1 class="bride-name">गंगा</h1>
+          <span class="role">सुपुत्री</span>
+        </div>
+        <span class="ampersand">&amp;</span>
+        <div class="name-block">
+          <h1 class="groom-name">देवेंद्र</h1>
+          <span class="role">सुपुत्र</span>
+        </div>
+      </div>
+
+      <div class="parents-info">
+        <p class="parents-line">
+          <span>श्रीमती बिमला देवी &amp; श्री दयानंद ममगाई</span>
+          <span class="parents-sep">·</span>
+          <span>श्रीमती हेमा देवी &amp; श्री मुकुंदराम काला</span>
+        </p>
+      </div>
+
+      <!-- Countdown -->
+      <div class="countdown-wrap">
+        <div class="cd-box"><span id="cd-days">--</span><small>DAYS</small></div>
+        <div class="cd-box"><span id="cd-hours">--</span><small>HOURS</small></div>
+        <div class="cd-box"><span id="cd-mins">--</span><small>MINS</small></div>
+        <div class="cd-box"><span id="cd-secs">--</span><small>SECS</small></div>
+      </div>
+
+      <div class="venue-chip">
+        <span class="venue-icon">📍</span>
+        <span>ग्राम कोठा, कुनिगाड, गैरसैण, चमोली</span>
+      </div>
+
+      <div class="shloka-wrap">
+        <p class="shloka-text">सर्वमङ्गलमाङ्गल्ये शिवे सर्वार्थसाधिके।</p>
+        <p class="shloka-text">शरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तु ते॥</p>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span class="scroll-arrow">&#8595;</span>
+    </div>
+  </section>
+
+  <!-- ===== DIVIDER ===== -->
+  <div class="section-divider">
+    <span class="divider-ornament">❧ शादी का उत्सव ❧</span>
+  </div>
+
+  <!-- ===== EVENTS ===== -->
+  <section class="events-section" id="events">
+    <h2 class="section-title">विवाह कार्यक्रम</h2>
+
+    <!-- DATE: 29 April -->
+    <div class="date-heading">
+      <span class="date-pill">29 अप्रैल 2026 – बुधवार</span>
+    </div>
+
+    <div class="events-grid">
+
+      <div class="event-card" data-aos="fade-up">
+        <div class="event-img-wrap ganesh">
+          <img class="event-img" src="https://source.unsplash.com/400x200/?ganesh,diya,puja&sig=1" alt="गणेश पूजा" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+          <div class="event-emoji-fallback">🪔</div>
+        </div>
+        <div class="event-body">
+          <h3 class="event-name">गणेश पूजा</h3>
+          <p class="event-time">29 अप्रैल • प्रातः 8:00 बजे</p>
+          <p class="event-desc">विघ्नहर्ता गणेश जी का आह्वान कर विवाह के शुभ अवसर पर आशीर्वाद ग्रहण किया जाएगा। हर कार्य में सिद्धि के देवता को प्रथम नमन।</p>
+        </div>
+      </div>
+
+      <div class="event-card" data-aos="fade-up">
+        <div class="event-img-wrap snan">
+          <img class="event-img" src="https://source.unsplash.com/400x200/?haldi,flowers,ritual&sig=2" alt="मंगल स्नान" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+          <div class="event-emoji-fallback">🌸</div>
+        </div>
+        <div class="event-body">
+          <h3 class="event-name">मंगल स्नान</h3>
+          <p class="event-time">29 अप्रैल • प्रातः 9:00 बजे</p>
+          <p class="event-desc">हल्दी, चंदन और पुष्पों से सुगंधित जल से वधू का पावन स्नान। मन, वचन और काया को शुद्ध करने की देवभूमि परंपरा।</p>
+        </div>
+      </div>
+
+      <div class="event-card" data-aos="fade-up">
+        <div class="event-img-wrap sangeet">
+          <img class="event-img" src="https://source.unsplash.com/400x200/?indian,music,dance,celebration&sig=3" alt="महिला संगीत" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+          <div class="event-emoji-fallback">🎶</div>
+        </div>
+        <div class="event-body">
+          <h3 class="event-name">महिला संगीत</h3>
+          <p class="event-time">29 अप्रैल • दोपहर 2:00 बजे</p>
+          <p class="event-desc">सुहागिनों के गीत, ढोल की थाप और रंग-बिरंगी रंगोली के साथ महिलाओं का उल्लासमय संगीत समारोह। पहाड़ी लोकगीतों की गूंज।</p>
+        </div>
+      </div>
+
+      <div class="event-card" data-aos="fade-up">
+        <div class="event-img-wrap mehndi">
+          <img class="event-img" src="https://source.unsplash.com/400x200/?mehndi,henna,hands&sig=4" alt="मेहंदी" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+          <div class="event-emoji-fallback">🌿</div>
+        </div>
+        <div class="event-body">
+          <h3 class="event-name">मेहंदी</h3>
+          <p class="event-time">29 अप्रैल • रात्रि 8:00 बजे</p>
+          <p class="event-desc">वधू के हाथों पर प्रेम और सौभाग्य की कहानी लिखी जाएगी मेहंदी की हरी-भरी बेल से। जितना गहरा रंग उतना गहरा प्यार।</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- DATE: 30 April -->
+    <div class="date-heading">
+      <span class="date-pill">30 अप्रैल 2026 – गुरुवार</span>
+    </div>
+
+    <div class="events-grid">
+
+      <div class="event-card featured" data-aos="fade-up">
+        <div class="event-img-wrap snan2">
+          <img class="event-img" src="https://source.unsplash.com/400x200/?lotus,flowers,sacred&sig=5" alt="मंगल स्नान वर" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+          <div class="event-emoji-fallback">🪷</div>
+        </div>
+        <div class="event-body">
+          <h3 class="event-name">मंगल स्नान (वर)</h3>
+          <p class="event-time">30 अप्रैल • प्रातः 9:00 बजे</p>
+          <p class="event-desc">विवाह के दिन वर का पवित्र मंगल स्नान। गंगाजल और सुगंधित पुष्पों से सजे जल से शुभारंभ।</p>
+        </div>
+      </div>
+
+      <div class="event-card featured" data-aos="fade-up">
+        <div class="event-img-wrap baraat">
+          <img class="event-img" src="https://source.unsplash.com/400x200/?wedding,procession,india&sig=6" alt="बारात स्वागत" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+          <div class="event-emoji-fallback">🐎</div>
+        </div>
+        <div class="event-body">
+          <h3 class="event-name">बारात स्वागत</h3>
+          <p class="event-time">30 अप्रैल • प्रातः 11:00 बजे</p>
+          <p class="event-desc">बैंड-बाजे और ढोल की धुन पर वर की बारात का भव्य स्वागत। द्वारचार और मिलनी की मंगलमय परंपरा।</p>
+        </div>
+      </div>
+
+      <div class="event-card featured" data-aos="fade-up">
+        <div class="event-img-wrap bhojan">
+          <img class="event-img" src="https://source.unsplash.com/400x200/?indian,food,feast,thali&sig=7" alt="प्रीतिभोज" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+          <div class="event-emoji-fallback">🍛</div>
+        </div>
+        <div class="event-body">
+          <h3 class="event-name">प्रीतिभोज</h3>
+          <p class="event-time">30 अप्रैल • दोपहर 1:00 बजे</p>
+          <p class="event-desc">स्वजन, परिजन और बाराती सभी को पारंपरिक कुमाऊँनी व्यंजनों का भव्य भोजन। प्रेम और आतिथ्य का उत्सव।</p>
+        </div>
+      </div>
+
+      <div class="event-card highlight" data-aos="fade-up">
+        <div class="event-img-wrap vivah">
+          <img class="event-img" src="https://source.unsplash.com/400x200/?fire,ceremony,sacred,ritual&sig=8" alt="विवाह लग्न" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+          <div class="event-emoji-fallback">🔥</div>
+        </div>
+        <div class="event-body">
+          <h3 class="event-name">विवाह लग्न</h3>
+          <p class="event-time">30 अप्रैल • शुभ लग्नानुसार</p>
+          <p class="event-desc">अग्नि को साक्षी मानकर सात फेरों के साथ गंगा और देवेंद्र का पवित्र विवाह संपन्न होगा। देवभूमि की परंपराओं के साथ पावन बंधन।</p>
+        </div>
+      </div>
+
+      <div class="event-card featured" data-aos="fade-up">
+        <div class="event-img-wrap vidai">
+          <img class="event-img" src="https://source.unsplash.com/400x200/?sunset,mountains,farewell&sig=9" alt="विदाई" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+          <div class="event-emoji-fallback">🌅</div>
+        </div>
+        <div class="event-body">
+          <h3 class="event-name">विदाई</h3>
+          <p class="event-time">30 अप्रैल • सायं 5:00 बजे</p>
+          <p class="event-desc">आंसुओं और आशीर्वादों के साथ बेटी की विदाई। नए जीवन की ओर पहला कदम — मायके की यादों को संजोकर ससुराल की राह।</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== COUPLE VIDEO ===== -->
+  <div class="section-divider">
+    <span class="divider-ornament">❧ हमारी यादें ❧</span>
+  </div>
+  <section class="video-section" id="video">
+    <h2 class="section-title">हमारी कहानी</h2>
+    <div class="video-wrap">
+      <video id="coupleVideo" src="couple.mp4" controls preload="metadata" poster="couple.jpg" playsinline>
+        आपका ब्राउज़र वीडियो को सपोर्ट नहीं करता।
+      </video>
+    </div>
+  </section>
+
+  <!-- ===== VENUE ===== -->
+  <section class="venue-section" id="venue">
+    <div class="section-divider">
+      <span class="divider-ornament">❧ विवाह स्थल ❧</span>
+    </div>
+    <div class="venue-card">
+      <div class="venue-icon-big">🏔️</div>
+      <h2 class="venue-title">विवाह स्थल</h2>
+      <p class="venue-address">ग्राम कोठा, कुनिगाड</p>
+      <p class="venue-address">गैरसैण, चमोली</p>
+      <p class="venue-address">उत्तराखंड</p>
+      <div class="venue-map-btn">
+        <a href="https://maps.google.com/?q=Gairsain,Chamoli,Uttarakhand" target="_blank" class="btn-gold">
+          📍 Google Maps पर देखें
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-mandala">✦ ॐ ✦</div>
+    <p class="footer-names">Ganga &amp; Devendra</p>
+    <p class="footer-date">30 अप्रैल 2026</p>
+    <div class="footer-parents">
+      <div>
+        <p class="fp-label">वधू पक्ष</p>
+        <p>श्रीमती बिमला देवी</p>
+        <p>श्री दयानंद ममगाई</p>
+      </div>
+      <div class="fp-divider">✦</div>
+      <div>
+        <p class="fp-label">वर पक्ष</p>
+        <p>श्रीमती हेमा देवी</p>
+        <p>श्री मुकुंदराम काला</p>
+      </div>
+    </div>
+    <p class="footer-note">सादर आमंत्रण है। आपकी उपस्थिति हमारे लिए आशीर्वाद होगी।</p>
+  </footer>
+
+  <!-- Background Music -->
+  <audio id="bgMusic" src="music.mp3" loop preload="auto"></audio>
+  <button id="musicBtn" class="music-btn" title="Toggle music" aria-label="Toggle background music">🎵</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
